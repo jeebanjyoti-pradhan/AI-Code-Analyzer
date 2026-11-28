@@ -20,7 +20,7 @@ const App = () => {
   const [review, setReview] = useState(``);
 
   async function reviewCode() {
-    const response = await axios.post("http://localhost:3000/ai/get-review", {
+    const response = await axios.post("https://ai-code-analyzer-backend-1oxx.onrender.com/ai/get-review", {
       code,
       language,
     });
