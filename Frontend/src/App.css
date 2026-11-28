@@ -1,0 +1,26 @@
+@media (max-width: 767px) {
+  .code-editor pre,
+  .code-editor code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (min-width: 768px) {
+  .code-editor pre {
+    white-space: pre;
+    overflow-x: auto;
+  }
+}
+
+.review-content pre {
+  white-space: pre-wrap;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.review-content pre code {
+  white-space: inherit;
+  overflow-wrap: anywhere;
+}
